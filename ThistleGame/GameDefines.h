@@ -1,0 +1,21 @@
+#pragma once
+
+#define FIRST_LEVEL "TestLevel"
+#define PLAYER_NAME "Player"
+#define PLAYER_POSITION "PlayerPosition"
+#define PLAYER_ROTATION "PlayerRotation"
+#define PLAYER_SCALE "PlayerScale"
+#define PLAYER_STATS "PlayerStats"
+#define PLAYER_HEALTH "PlayerHealth"
+#define PLAYER_COINS "PlayerCoins"
+#define WAND_STATS "WandStats"
+#define PLAYER_IS_DASHING "PlayerIsDashing"
+#define PLAYER_CAN_FIRE "PlayerCanFire"
+#define PLAYER_MASS 3.f
+#define COLLECTIBLE_COUNT "CollectibleCount"
+#define COIN_ARCHETYPE "Coin"
+#define POTION_COUNT "PotionCount"
+#define POTION_ARCHETYPE "Potion"
+#define ENEMY_COUNT "EnemyCount"
+#define GAME_PROCESSING_STATE "GameState"
+#define UPGRADE_CARDS_ACTIVE "UpgradeCardsActive"

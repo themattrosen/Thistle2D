@@ -16,6 +16,7 @@
 
 # Debugger Files
 *.pdb
+*.idb
 
 # Compiled Dynamic libraries
 *.so
@@ -32,10 +33,10 @@
 *.a
 *.lib
 
-# Executables
-*.exe
-*.out
-*.app
-
 # debug information files
 *.dwo
+
+# directories
+bin-int/*
+.vs/*
+*.user

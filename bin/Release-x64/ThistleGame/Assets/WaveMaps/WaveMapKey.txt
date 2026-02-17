@@ -1,0 +1,1 @@
+<wave number> <number of seconds to spawn> <number of enemies to spawn> <type of enemy to spawn>

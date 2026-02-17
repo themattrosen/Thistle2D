@@ -1,0 +1,132 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="4.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup>
+    <Filter Include="GameStates">
+      <UniqueIdentifier>{f661c88a-3706-4f7a-8431-d3cd71f7a00c}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Level">
+      <UniqueIdentifier>{def4377a-d8b3-492e-8d67-69748fe28195}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="GameObjects">
+      <UniqueIdentifier>{67ff4e31-3746-4f0d-9644-87ceadccbfa4}</UniqueIdentifier>
+    </Filter>
+  </ItemGroup>
+  <ItemGroup>
+    <ClCompile Include="main.cpp" />
+    <ClCompile Include="GameManager.cpp">
+      <Filter>GameStates</Filter>
+    </ClCompile>
+    <ClCompile Include="TestLevel.cpp">
+      <Filter>GameStates</Filter>
+    </ClCompile>
+    <ClCompile Include="LevelGen.cpp">
+      <Filter>Level</Filter>
+    </ClCompile>
+    <ClCompile Include="PlayerController.cpp">
+      <Filter>GameObjects</Filter>
+    </ClCompile>
+    <ClCompile Include="CoinObject.cpp">
+      <Filter>GameObjects</Filter>
+    </ClCompile>
+    <ClCompile Include="SpawnerObject.cpp">
+      <Filter>GameObjects</Filter>
+    </ClCompile>
+    <ClCompile Include="EnemyObject.cpp">
+      <Filter>GameObjects</Filter>
+    </ClCompile>
+    <ClCompile Include="Zombie.cpp">
+      <Filter>GameObjects</Filter>
+    </ClCompile>
+    <ClCompile Include="WandController.cpp">
+      <Filter>GameObjects</Filter>
+    </ClCompile>
+    <ClCompile Include="PotionObject.cpp">
+      <Filter>GameObjects</Filter>
+    </ClCompile>
+    <ClCompile Include="ProjectileObject.cpp">
+      <Filter>GameObjects</Filter>
+    </ClCompile>
+    <ClCompile Include="WaveManager.cpp">
+      <Filter>GameStates</Filter>
+    </ClCompile>
+    <ClCompile Include="Wave.cpp">
+      <Filter>GameStates</Filter>
+    </ClCompile>
+    <ClCompile Include="LevelUpManager.cpp">
+      <Filter>GameStates</Filter>
+    </ClCompile>
+    <ClCompile Include="UpgradeCardObject.cpp">
+      <Filter>GameObjects</Filter>
+    </ClCompile>
+  </ItemGroup>
+  <ItemGroup>
+    <ClInclude Include="GameManager.h">
+      <Filter>GameStates</Filter>
+    </ClInclude>
+    <ClInclude Include="TestLevel.h">
+      <Filter>GameStates</Filter>
+    </ClInclude>
+    <ClInclude Include="GameDefines.h" />
+    <ClInclude Include="Level.h">
+      <Filter>Level</Filter>
+    </ClInclude>
+    <ClInclude Include="LevelCommon.h">
+      <Filter>Level</Filter>
+    </ClInclude>
+    <ClInclude Include="LevelGen.h">
+      <Filter>Level</Filter>
+    </ClInclude>
+    <ClInclude Include="CameraController.h">
+      <Filter>GameObjects</Filter>
+    </ClInclude>
+    <ClInclude Include="PlayerController.h">
+      <Filter>GameObjects</Filter>
+    </ClInclude>
+    <ClInclude Include="AnimController.h">
+      <Filter>GameObjects</Filter>
+    </ClInclude>
+    <ClInclude Include="Health.h">
+      <Filter>GameObjects</Filter>
+    </ClInclude>
+    <ClInclude Include="Stats.h">
+      <Filter>GameObjects</Filter>
+    </ClInclude>
+    <ClInclude Include="CoinObject.h">
+      <Filter>GameObjects</Filter>
+    </ClInclude>
+    <ClInclude Include="SpawnerObject.h">
+      <Filter>GameObjects</Filter>
+    </ClInclude>
+    <ClInclude Include="Zombie.h">
+      <Filter>GameObjects</Filter>
+    </ClInclude>
+    <ClInclude Include="EnemyObject.h">
+      <Filter>GameObjects</Filter>
+    </ClInclude>
+    <ClInclude Include="ProjectileObject.h">
+      <Filter>GameObjects</Filter>
+    </ClInclude>
+    <ClInclude Include="WandController.h">
+      <Filter>GameObjects</Filter>
+    </ClInclude>
+    <ClInclude Include="PotionObject.h">
+      <Filter>GameObjects</Filter>
+    </ClInclude>
+    <ClInclude Include="GameStateTypes.h" />
+    <ClInclude Include="WaveManager.h">
+      <Filter>GameStates</Filter>
+    </ClInclude>
+    <ClInclude Include="Wave.h">
+      <Filter>GameStates</Filter>
+    </ClInclude>
+    <ClInclude Include="LevelUpManager.h">
+      <Filter>GameStates</Filter>
+    </ClInclude>
+    <ClInclude Include="UpgradeCardObject.h">
+      <Filter>GameObjects</Filter>
+    </ClInclude>
+    <ClInclude Include="UpgradeTypes.h">
+      <Filter>GameObjects</Filter>
+    </ClInclude>
+  </ItemGroup>
+</Project>
